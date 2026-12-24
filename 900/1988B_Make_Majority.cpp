@@ -1,4 +1,4 @@
-// 1988  - Make Majority 
+// 1988B  - Make Majority 
 #include <iostream>
 #include <map>
 #include <string>
