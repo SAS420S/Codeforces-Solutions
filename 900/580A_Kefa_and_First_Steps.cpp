@@ -1,0 +1,24 @@
+// 580A - Kefa and First Steps
+#include <iostream>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int n; cin >> n;
+    int max, temp, x, y;
+    max = temp = 1;
+    for(int i=0; i<n; i++){
+        cin >> x;
+        if(i == 0){
+            y = x;
+            continue;
+        }
+        if(y > x) temp = 1;
+        else temp++;
+        if(temp > max) max = temp;
+        y = x;
+    }
+    cout << max;
+    return 0;
+}
